@@ -45,9 +45,18 @@ def mergesort(list_to_sort_by_merge):
 my_list = [54, 26, 93, 17, 77, 31, 44, 55, 20]
 x = range(len(my_list))
 
-plt.plot(x, my_list)
+plt.bar(x, my_list)
+plt.xticks(x)
+plt.xlabel("Reihenfolge")
+plt.ylabel("Wert")
+plt.title("Eingabe")
 plt.show()
 
 my_list = mergesort(my_list)
-plt.plot(x, my_list)
+plt.bar(x, my_list)
+plt.xticks(x)
+plt.xlabel("Reihenfolge")
+plt.ylabel("Wert")
+plt.title("nach Sortierung mit mergesort")
+
 plt.show()
